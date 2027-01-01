@@ -20,3 +20,5 @@ Web estática, sin compilación. El progreso y la racha se guardan en el navegad
 - Lenguas: artículo 1 de la Declaración Universal de Derechos Humanos, vía el paquete [udhr](https://www.npmjs.com/package/udhr) (MIT).
 - Montes: Wikipedia, lista de puntos extremos por país (consultada en diciembre de 2026).
 - Los países misteriosos y la lista de ríos están escritos a mano.
+
+- **Compartir en español:** `/es/` da la vista previa en español y abre el juego en español. Imágenes: `share.png` y `share-es.png`.
