@@ -199,9 +199,11 @@ async function tablas(){const box=el('section',{id:'board'}),yoS=quien(),dia=s.d
   if(foco)$(foco)?.focus({preventScroll:true})};
  pinta()}
 
-function start(){t=T[id];msg='';document.documentElement.lang=id;document.querySelector('meta[name=description]').content=t.desc;$('pie1').textContent=t.pie1;$('pie2').textContent=t.pie2;$('lang').ariaLabel=t.idioma;
+function start(){t=T[id];msg='';document.documentElement.lang=id;document.querySelector('meta[name=description]').content=t.desc;$('brand').href='https://iramala.com/'+(id==='es'?'?lang=es':'');$('pie1').textContent=t.pie1;$('pie2').textContent=t.pie2;$('lang').ariaLabel=t.idioma;
  for(const b of $('lang').children)b.ariaPressed=String(b.lang===id);draw()}
 const g=load('whereabouts-hoy');s=g&&g.v===1&&g.day===today?g:fresh(today,false);Q=ronda(s.r);
+// Back to the home page. A round that is not saved asks first.
+$('brand').addEventListener('click',e=>{if(s.practice&&s.pts.length<N&&!confirm(id==='es'?'¿Salir de esta ronda? No se guardará.':'Leave this round? It won’t be saved.'))e.preventDefault()});
 for(const b of $('lang').children)b.onclick=()=>{if(b.lang===id)return;id=b.lang;save('idioma',id);start()};
 if(new URLSearchParams(location.search).get('lang')){save('idioma',id);try{history.replaceState(null,'',location.pathname+location.hash)}catch{}}
 start();
