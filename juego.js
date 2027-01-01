@@ -108,6 +108,7 @@ const fresh=(r,p)=>({v:1,day:today,r,practice:p,i:0,lv:0,pts:[],ans:false,no:[],
 const worth=()=>[100,75,50,25][s.lv]??0;
 const keep=()=>{if(!s.practice)save('whereabouts-hoy',s)};
 function finish(p){s.ans=true;s.pts.push(p);
+ if(!s.practice){if(s.pts.length===1)window.IRAMALA?.count?.('start');if(s.pts.length===N)window.IRAMALA?.count?.('finish');}
  if(!s.practice&&s.pts.length===N){const h=load('whereabouts-racha')||{n:0,last:null};if(h.last!==s.day)save('whereabouts-racha',{n:h.last===s.day-1?h.n+1:1,last:s.day})}
  msg='';keep();draw('next')}
 function help(x){s.lv++;msg=x||'';keep();draw(s.lv===3?'opt0':'guess')}
