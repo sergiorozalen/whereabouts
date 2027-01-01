@@ -1,4 +1,4 @@
-// Irreflection Games: the ink look, drawing side. Everything is printed twice, in pink and in blue.
+// Iramala: the ink look, drawing side. Everything is printed twice, in pink and in blue.
 const INK=(()=>{
 const PINK='#ff4f7b',BLUE='#1f49d8',SKY='#6d8cf0';
 // Rough edges, dots and pinholes, shared by every drawing on the page.

@@ -162,7 +162,7 @@ function draw(f){route();$('day').textContent=s.practice?t.practica:t.hoy+d0.toL
   card.append(el('p',{id:'msg',role:'status',textContent:msg}))}
  if(f)$(f)?.focus({preventScroll:true})}
 function end(f){const sum=s.pts.reduce((a,c)=>a+c,0),h=load('whereabouts-racha');
- const sq=s.pts.map(p=>({100:'🟩',75:'🟨',50:'🟧',25:'🟥'}[p]||'⬛')).join(''),txt=`Whereabouts ${sum}/500\n${sq}\nhttps://whereabouts.irreflexiones.com`,say=el('p',{id:'msg',role:'status'});
+ const sq=s.pts.map(p=>({100:'🟩',75:'🟨',50:'🟧',25:'🟥'}[p]||'⬛')).join(''),txt=`Whereabouts ${sum}/500\n${sq}\nhttps://whereabouts.iramala.com`,say=el('p',{id:'msg',role:'status'});
  card.append(el('p',{className:'res',textContent:t.rangos[sum>=400?0:sum>=275?1:sum>=125?2:3]}),el('p',{className:'score'},el('span',{className:'dbl',textContent:sum}),el('small',{textContent:t.de500})),
  el('p',{style:'margin:0',textContent:s.practice?t.nocuenta:(h?t.racha(h.n):'')+t.manana}),
  el('ul',{className:'list'},...s.pts.map((p,i)=>el('li',{},el('span',{textContent:(Q[i].k==='gente'?nom(Q[i].a[0])+': '+cifra(PAIS[Q[i].a[0]].p):respuesta(Q[i]))}),el('b',{textContent:p})))),

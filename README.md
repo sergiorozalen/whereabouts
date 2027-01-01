@@ -1,6 +1,6 @@
 # Whereabouts
 
-Juego diario de geografía, en inglés (por defecto) y español: cinco preguntas mezcladas al día. Es de Irreflection Games, hermano de [¿De qué libro es?](https://github.com/sergiorozalen/de-que-libro-es).
+Juego diario de geografía, en inglés (por defecto) y español: cinco preguntas mezcladas al día. Es de Iramala, hermano de [¿De qué libro es?](https://github.com/sergiorozalen/de-que-libro-es).
 
 Web estática, sin compilación. El progreso y la racha se guardan en el navegador; la clasificación, en Supabase.
 
